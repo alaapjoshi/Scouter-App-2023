@@ -1,0 +1,26 @@
+{
+ "title": "Scouter App 2023",
+ "eyebrow": "Android robotics scouting app",
+ "tagline": "Robotics scouts log match performance and share reports by QR code.",
+ "chips": [
+  "Android Studio",
+  "Java",
+  "XML",
+  "ZXing"
+ ],
+ "accent": "#C40818",
+ "stats": [
+  [
+   "128",
+   "commits"
+  ],
+  [
+   "10.7k",
+   "lines of code"
+  ],
+  [
+   "30",
+   "QR report fields"
+  ]
+ ]
+}
